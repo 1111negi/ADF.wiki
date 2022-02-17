@@ -29,8 +29,6 @@ https://www.kaggle.com/olistbr/brazilian-ecommerce
 * olist_sellers_dataset.csv
 * product_category_name_tran
 
-![Database Design](https://raw.githubusercontent.com/AzureDataAnalytics/ETL/main/HRhd2Y0.png?token=GHSAT0AAAAAABPJK2GGONV6OFMV2FFXCHSQYPKRV4Q)
-![ER Diagram](https://raw.githubusercontent.com/AzureDataAnalytics/ETL/main/image_2022_01_14T15_05_07_139Z.png?token=GHSAT0AAAAAABPJK2GGHVAQ2QACZO2SELM4YPK2IOQ)
 
 
 
